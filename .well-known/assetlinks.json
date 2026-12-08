@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.treinaco.lab",
+      "sha256_cert_fingerprints": ["D7:29:B5:83:98:B6:B2:FB:D7:11:B0:D3:82:9A:C1:A8:B7:44:45:7E:11:9C:6D:95:B4:E9:FF:F3:34:D5:ED:4F"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.boratreinar",
+      "sha256_cert_fingerprints": ["D7:29:B5:83:98:B6:B2:FB:D7:11:B0:D3:82:9A:C1:A8:B7:44:45:7E:11:9C:6D:95:B4:E9:FF:F3:34:D5:ED:4F"]
+    }
+  }
+]
