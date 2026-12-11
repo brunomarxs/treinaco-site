@@ -26,8 +26,13 @@
   li { margin: 6px 0; }
   .warn { display: none; background: rgb(255 138 30 / .12); border: 1px solid rgb(255 138 30 / .4); color: #FFD25A; border-radius: 14px; padding: 12px 14px; margin: 0 0 16px; font-size: 15px; }
   .noapp .warn { display: block; }
-  [data-show] { display: none; }
-  [data-state="ok"] [data-show~="ok"], [data-state="desktop"] [data-show~="desktop"], [data-state="bad"] [data-show~="bad"] { display: block; }
+  [data-show], [hidden] { display: none !important; }
+  [data-state="android"] [data-show~="android"], [data-state="ios"] [data-show~="ios"], [data-state="desktop"] [data-show~="desktop"], [data-state="bad"] [data-show~="bad"] { display: block !important; }
+  .noapp [data-hide~="noapp"] { display: none !important; }
+  .qr { background: #FFFFFF; border-radius: 18px; padding: 14px; width: 220px; height: 220px; margin: 6px 0 18px; box-sizing: border-box; }
+  .qr svg { display: block; width: 100%; height: 100%; }
+  .official { margin-top: 14px; font-size: 13px; color: #A39791; }
+  .official b { color: #E6DDD6; font-weight: 600; }
   footer { margin-top: 36px; font-size: 13px; color: #7A6E68; }
   footer a { color: #A39791; }
 </style>
