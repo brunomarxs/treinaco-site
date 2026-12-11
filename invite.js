@@ -26,18 +26,21 @@
     var fallback = page + '?semapp=1#' + tok;
     document.getElementById('open').href = 'intent://c?t=' + tok + '#Intent;scheme=' + scheme + ';package=' + pkg +
       ';S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end';
-    // só aceita link da Play Store como destino de instalação
-    if (/^https:\/\/play\.google\.com\//.test(play)) {
-      var p = document.getElementById('play');
-      p.href = play;
-      p.hidden = false;
+    // instalação pela Play (teste fechado): grupo de testadores → participar do teste → loja.
+    // Só aceita endereços do Google; vazio enquanto o teste não estiver publicado.
+    var group = b.getAttribute('data-group') || '';
+    if (/^https:\/\/play\.google\.com\/apps\/testing\//.test(play) && /^https:\/\/groups\.google\.com\/g\//.test(group)) {
+      document.getElementById('step-group').href = group;
+      document.getElementById('step-optin').href = play;
+      document.getElementById('step-store').href = 'https://play.google.com/store/apps/details?id=' + pkg;
+      var steps = document.getElementById('playsteps');
+      steps.hidden = false;
       document.getElementById('noplay').hidden = true;
-      // sem o app: instalar vira a ação principal e vem primeiro
+      // sem o app: os passos de instalação vêm antes do botão de abrir
       if (noApp) {
         var o = document.getElementById('open');
-        p.className = 'btn primary';
         o.className = 'btn';
-        o.parentNode.insertBefore(p, o);
+        o.parentNode.insertBefore(steps, o);
       }
     }
   } else if (ios) {
