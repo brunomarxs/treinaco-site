@@ -35,6 +35,7 @@
       document.getElementById('step-store').href = 'https://play.google.com/store/apps/details?id=' + pkg;
       var steps = document.getElementById('playsteps');
       steps.hidden = false;
+      if (window.treinacoPassos) window.treinacoPassos();
       document.getElementById('noplay').hidden = true;
       // sem o app: os passos de instalação vêm antes do botão de abrir
       if (noApp) {
