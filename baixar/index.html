@@ -35,6 +35,57 @@
   #playsteps li .btn { margin: 10px 0 4px; }
   .official { margin-top: 14px; font-size: 13px; color: #A39791; }
   .official b { color: #E6DDD6; font-weight: 600; }
+
+  /* passo a passo da Play (teste fechado) */
+  .tip { background: #171210; border: 1px solid #3A2F2A; border-radius: 16px; padding: 14px 16px; margin: 18px 0 0; font-size: 15px; color: #E6DDD6; }
+  .tip b { color: #F6EFE9; }
+  .stepper { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 0; margin: 22px 0 6px; counter-reset: s; }
+  .stepper li { margin: 0; font: 600 12px/1.2 ui-monospace, monospace; letter-spacing: .06em; text-transform: uppercase; color: #7A6E68; padding-top: 10px; border-top: 4px solid #2A211E; }
+  .stepper li.on { color: #FF8A1E; border-color: #FF8A1E; }
+  .stepper li.ok { color: #4CD38A; border-color: #4CD38A; }
+  .step { background: #171210; border: 1px solid #241C19; border-radius: 20px; margin-top: 14px; overflow: hidden; }
+  .step.on { border-color: rgb(255 138 30 / .55); }
+  .step > .sh { display: flex; align-items: center; gap: 12px; width: 100%; padding: 16px 18px; background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  .step .num { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font: 800 15px/1 system-ui, sans-serif; background: #2A211E; color: #A39791; }
+  .step.on .num { background: #FF8A1E; color: #0D0A09; }
+  .step.ok .num { background: #4CD38A; color: #0D0A09; }
+  .step h2 { flex: 1; margin: 0; font-size: 18px; line-height: 1.25; }
+  .step .tag { font: 600 12px/1 ui-monospace, monospace; letter-spacing: .06em; text-transform: uppercase; color: #4CD38A; display: none; }
+  .step.ok .tag { display: inline; }
+  .step .sb { padding: 0 18px 18px; }
+  .js .step:not(.open) .sb { display: none; }
+  .js .step.later { opacity: .55; }
+  .how { margin: 4px 0 0; padding-left: 22px; }
+  .how li { margin: 8px 0; }
+  .mock { margin: 16px 0 0; }
+  .mock figcaption { font: 500 11px/1.3 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #A39791; margin-bottom: 8px; }
+  .scr { background: #FFFFFF; color: #202124; border-radius: 14px; padding: 12px 14px 16px; font: 14px/1.35 system-ui, Roboto, sans-serif; position: relative; }
+  .scr .top { display: flex; justify-content: space-between; align-items: center; color: #5F6368; font-size: 13px; padding-bottom: 10px; border-bottom: 1px solid #E8EAED; }
+  .scr .top .who { width: 26px; height: 26px; border-radius: 50%; background: #FF8A1E; }
+  .scr .ttl { font-size: 18px; font-weight: 500; margin: 12px 0 2px; color: #202124; }
+  .scr .sub { color: #5F6368; font-size: 13px; margin: 0 0 12px; }
+  .scr .line { height: 8px; border-radius: 4px; background: #E8EAED; margin: 8px 0; }
+  .scr .line.s { width: 60%; }
+  .scr .pill { display: inline-block; border-radius: 20px; padding: 9px 18px; font-weight: 600; font-size: 14px; background: #1A73E8; color: #FFFFFF; }
+  .scr .pill.ghost { background: #FFFFFF; color: #1A73E8; border: 1px solid #DADCE0; padding: 6px 12px; font-size: 13px; }
+  .scr .hl { outline: 3px solid #FF8A1E; outline-offset: 3px; border-radius: 22px; }
+  .scr .tap { display: inline-block; margin-left: 10px; font: 700 12px/1 system-ui, sans-serif; color: #C2410C; vertical-align: middle; }
+  .scr .deny { color: #3C4043; font-size: 14px; margin: 14px 0 4px; }
+  .scr .faint { color: #9AA0A6; font-size: 12px; text-decoration: line-through; }
+  .trouble { margin-top: 16px; border-radius: 14px; background: rgb(255 138 30 / .1); border: 1px solid rgb(255 138 30 / .35); padding: 0 14px; font-size: 15px; color: #E6DDD6; }
+  .trouble summary, .peek summary { cursor: pointer; list-style: none; display: flex; gap: 8px; align-items: flex-start; font-weight: 700; color: #FFD25A; padding: 12px 0; }
+  .trouble summary::-webkit-details-marker, .peek summary::-webkit-details-marker { display: none; }
+  .trouble summary::before, .peek summary::before { content: '›'; font-size: 20px; line-height: 1; transition: transform .2s; flex: none; width: 12px; }
+  .trouble[open] summary::before, .peek[open] summary::before { transform: rotate(90deg); }
+  .trouble[open] { padding-bottom: 12px; }
+  .trouble ul { margin: 0; padding-left: 20px; }
+  .peek { margin-top: 6px; }
+  .peek summary { padding: 6px 0; font-size: 15px; color: #FF8A1E; }
+  .peek .scr { margin-top: 6px; }
+  .done-note { margin: 12px 0 0; font-size: 14px; }
+  .acts .btn:first-child { margin-top: 18px; }
+  .linkbtn { background: none; border: 0; color: #A39791; font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer; padding: 10px 0; }
+  .help { margin-top: 22px; font-size: 15px; color: #E6DDD6; }
   footer { margin-top: 36px; font-size: 13px; color: #7A6E68; }
   footer a { color: #A39791; }
 </style>
@@ -45,15 +96,98 @@
   <p class="eyebrow">Fase de testes</p>
 
   <div data-show="android">
-    <h1>Instale o Treinaço</h1>
-    <p>O Treinaço está em teste fechado na Play Store. São três passos, com a sua conta Google:</p>
-    <div class="card" id="playsteps">
-      <ol>
-        <li>Entre no grupo de testadores e toque em <b>Participar do grupo</b>.<br><a class="btn" id="step-group" href="#">Abrir o grupo</a></li>
-        <li>Aceite o convite do teste.<br><a class="btn" id="step-optin" href="#">Participar do teste</a></li>
-        <li>Instale o app.<br><a class="btn primary" id="step-store" href="#">Abrir na Play Store</a></li>
-      </ol>
-    </div>
+    <h1>Entre no teste do Treinaço</h1>
+    <p>O app ainda está em <b>teste fechado</b> na Play Store. Por isso, só desta vez, são 3 passos. Leva uns 3 minutos.</p>
+    <div class="tip"><b>Antes de começar:</b> use nos 3 passos a mesma conta Google da Play Store do seu celular. Para conferir, abra a Play Store e toque na sua foto, no canto de cima: o e-mail que aparece é o que vale.</div>
+
+    <ol class="stepper" aria-hidden="true"><li data-s="1">1 · Grupo</li><li data-s="2">2 · Convite</li><li data-s="3">3 · Instalar</li></ol>
+
+    <section class="step" data-s="1">
+      <button class="sh" type="button" aria-expanded="true"><span class="num">1</span><h2>Entre no grupo de testadores</h2><span class="tag">Feito</span></button>
+      <div class="sb">
+        <p>É assim que o Google libera o teste para a sua conta. Você não recebe e-mails nem precisa escrever nada no grupo.</p>
+        <ol class="how">
+          <li>Toque em <b>Abrir o grupo</b>, aqui embaixo. Abre o Google Grupos, na página <b>Treinaço testadores</b>.</li>
+          <li>Apareceu <b>“Você não tem permissão para acessar este conteúdo”</b>? É só o navegador sem a sua conta: toque em <b>Fazer login</b>, no canto de cima, e entre com o Gmail da Play Store.
+            <details class="peek"><summary>Ver como é essa tela</summary>
+              <div class="scr" role="img" aria-label="Página do grupo sem login, com o botão Fazer login em destaque">
+                <div class="top"><span>Grupos</span><span class="pill ghost hl">Fazer login</span></div>
+                <div class="ttl">Treinaço testadores</div>
+                <p class="deny">Você não tem permissão para acessar este conteúdo.</p>
+                <p class="faint">Entrar em contato com proprietários e gerentes</p>
+              </div>
+              <p class="muted" style="margin:8px 0 0">Não precisa falar com os proprietários do grupo: depois do login, o botão de participar aparece.</p>
+            </details>
+          </li>
+          <li>Toque no botão azul <b>Participar do grupo</b>.</li>
+          <li>Abre uma janela. Não precisa mudar nada: toque em <b>Participar do grupo</b> de novo, no fim dela.</li>
+        </ol>
+        <figure class="mock"><figcaption>O botão que você procura (desenho simplificado)</figcaption>
+          <div class="scr" role="img" aria-label="Página do grupo com o botão azul Participar do grupo em destaque">
+            <div class="top"><span>Grupos</span><span class="who"></span></div>
+            <div class="ttl">Treinaço testadores</div>
+            <p class="sub">Grupo de testadores do app</p>
+            <span class="pill hl">Participar do grupo</span><span class="tap">← toque aqui</span>
+            <div class="line" style="margin-top:16px"></div><div class="line s"></div>
+          </div>
+        </figure>
+        <div class="acts">
+          <a class="btn primary" id="step-group" href="#" target="_blank" rel="noopener">Abrir o grupo</a>
+          <p class="muted done-note">Deu certo quando o botão <b>Participar do grupo</b> some. Volte para esta aba e toque em <b>Já entrei no grupo</b>.</p>
+          <button class="btn" type="button" data-go="2">Já entrei no grupo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" data-s="2">
+      <button class="sh" type="button" aria-expanded="true"><span class="num">2</span><h2>Aceite o convite do teste</h2><span class="tag">Feito</span></button>
+      <div class="sb">
+        <ol class="how">
+          <li>Toque em <b>Abrir o convite</b>. Abre uma página da Google Play sobre o teste do Treinaço.</li>
+          <li>Toque no botão azul <b>Tornar-se testador</b> (se a página estiver em inglês, <b>Become a tester</b>).</li>
+          <li>Aparece uma mensagem dizendo que agora você é testador.</li>
+        </ol>
+        <figure class="mock"><figcaption>O botão que você procura (desenho simplificado)</figcaption>
+          <div class="scr" role="img" aria-label="Página do convite do teste com o botão Tornar-se testador em destaque">
+            <div class="top"><span>Google Play</span><span class="who"></span></div>
+            <div class="ttl">Treinaço</div>
+            <p class="sub">Participe do teste e receba as versões novas antes de todo mundo.</p>
+            <span class="pill hl">Tornar-se testador</span><span class="tap">← toque aqui</span>
+          </div>
+        </figure>
+        <div class="acts">
+          <a class="btn primary" id="step-optin" href="#" target="_blank" rel="noopener">Abrir o convite</a>
+          <p class="muted done-note">Depois, volte para esta aba e toque em <b>Já virei testador</b>.</p>
+          <button class="btn" type="button" data-go="3">Já virei testador</button>
+        </div>
+        <details class="trouble"><summary>Diz que o app não está disponível ou que você não pode participar?</summary>
+          <ul>
+            <li>Confira se terminou o passo 1: o botão <b>Participar do grupo</b> tem que ter sumido.</li>
+            <li>Confira a conta: toque na foto no canto de cima da página e escolha o mesmo Gmail do grupo.</li>
+            <li>Acabou de entrar no grupo? Espere uns minutos e tente de novo.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="step" data-s="3">
+      <button class="sh" type="button" aria-expanded="true"><span class="num">3</span><h2>Instale o Treinaço</h2><span class="tag">Feito</span></button>
+      <div class="sb">
+        <ol class="how">
+          <li>Toque em <b>Abrir na Play Store</b> e depois em <b>Instalar</b>.</li>
+          <li>Abra o Treinaço e entre com a sua conta Google.</li>
+        </ol>
+        <div class="acts">
+          <a class="btn primary" id="step-store" href="#">Abrir na Play Store</a>
+        </div>
+        <details class="trouble"><summary>A Play Store diz que o item não foi encontrado?</summary>
+          <p style="margin:6px 0 0">O teste pode levar alguns minutos para liberar depois do passo 2. Espere de 5 a 10 minutos e tente de novo. Confira também se a Play Store está na mesma conta: toque na sua foto, no canto de cima.</p>
+        </details>
+      </div>
+    </section>
+
+    <p class="help">Travou em algum passo? Mande uma mensagem para quem te enviou este link, ou escreva para <b>treinaco.app@gmail.com</b> contando onde parou.</p>
+    <button class="linkbtn" type="button" data-go="1" data-reset>Começar do passo 1 de novo</button>
   </div>
 
   <div data-show="ios">
