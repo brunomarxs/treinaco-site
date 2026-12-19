@@ -41,6 +41,10 @@
   <h2>Onde fica guardado</h2>
   <p>Só o resumo acima (os números daquele treino) fica salvo junto ao registro do treino na sua conta: no celular e no servidor do app, para aparecer também se você entrar em outro aparelho. As medições completas continuam só no Health Connect. Ninguém além de você tem acesso a esses dados.</p>
 
+  <h2>Seu perfil</h2>
+  <p>No cadastro e em Perfil você pode informar idade, sexo, peso e altura. Só nome e e-mail são obrigatórios; o resto é opcional. Esses dados ficam na sua conta (no celular e no servidor do app) e servem para montar o seu perfil, como o IMC calculado a partir do peso e da altura. Somados, sem identificar ninguém, também ajudam a equipe a entender quem usa o app (por exemplo, quantas pessoas há em cada faixa de idade).</p>
+  <p>Se você entra com a conta Google, o app recebe do Google só o seu nome e e-mail. Até a versão 1.0.46, o login com Google também pedia permissão para ler o sexo e a data de nascimento, só para preencher esses campos no cadastro; a partir da versão 1.0.47 o app não pede mais esses dados e não guarda a data de nascimento. O personal não vê os dados do seu perfil, e eles não são usados para publicidade, vendidos nem compartilhados.</p>
+
   <h2>Se você treina com um personal</h2>
   <p>Ao aceitar o convite de um personal, os treinos que ele monta para você aparecem no app. Ele só vê os treinos que você concluiu se você ligar <b>Compartilhar dados de treino com personal</b> (em Perfil › Configurações), e mesmo assim vê só o dia, qual treino você fez, quantas séries concluiu e o cardio que você registrou (a atividade, como bike ou esteira, e os minutos). Com isso, o app mostra a ele o seu ritmo de treinos por semana e avisa quando você para de treinar, para ele poder te chamar. Dados de saúde, peso e medidas nunca são compartilhados com ele. Você pode desligar o compartilhamento ou encerrar o acompanhamento quando quiser.</p>
   <p>Nada é vendido nem compartilhado com terceiros.</p>
@@ -51,13 +55,17 @@
   <h2>Relatórios de falhas e dados de uso</h2>
   <p>Quando o app fecha sozinho, trava ou dá erro numa tela, ele envia um relatório para o <b>Firebase Crashlytics</b>, serviço do Google que guarda esses relatórios para a equipe do Treinaço. O relatório traz a parte do app em que o erro aconteceu, o modelo do celular, as versões do Android e do app, um identificador da instalação e um código aleatório da conta. <b>Não vão nome, e-mail nem dados de saúde</b>, e as mensagens de erro passam por uma limpeza no próprio celular antes de sair.</p>
   <p>O app também registra o que você faz nele, como iniciar e concluir um treino, para a gente entender o uso e melhorar. As duas coisas podem ser desligadas em <b>Perfil › Compartilhar dados de uso e falhas</b>.</p>
+  <h2>Google Analytics (app Android)</h2>
+  <p>A partir da versão 1.0.47, o app Android usa o <b>Google Analytics para Firebase</b>, serviço do Google, para a equipe entender o uso de forma somada: quais telas e funções são usadas, quantas pessoas usam por semana, de que país e cidade aproximados (o Google estima a partir do endereço de internet e não guarda esse endereço), o modelo do celular e as versões do Android e do app. Ele recebe o nome de cada ação (por exemplo, “treino concluído”) com valores simples, como a letra do treino ou quantos minutos durou, se você usa o app como aluno ou como personal, e um identificador da instalação do app.</p>
+  <p><b>Não vão nome, e-mail, idade, sexo, peso, altura nem dados de saúde, e não vai o ID de publicidade do celular.</b> Os dados não são usados para anúncios. Ele fica desligado quando você desliga <b>Perfil › Compartilhar dados de uso e falhas</b>. A versão web não usa o Google Analytics.</p>
 
   <h2>Feedback</h2>
   <p>Quando você manda um feedback pelo app (em <b>Perfil › Enviar feedback</b>, na pergunta rápida depois de alguns treinos ou na tela de erro), guardamos o que você escreveu, a nota, se der uma, e junto: a versão do app, o tipo e o modelo do aparelho, a tela em que você estava e, na tela de erro, a descrição técnica do erro já limpa. Só a equipe do Treinaço lê, junto com o nome e o e-mail da sua conta, para entender o problema e, se for o caso, responder. Nunca vão dados de saúde. O feedback é apagado junto com a conta.</p>
 
   <h2>Como desligar</h2>
   <ul>
-    <li>Relatórios de falhas e dados de uso: <b>Perfil › Compartilhar dados de uso e falhas</b>.</li>
+    <li>Relatórios de falhas, dados de uso e Google Analytics: <b>Perfil › Compartilhar dados de uso e falhas</b>.</li>
+    <li>Idade, sexo, peso e altura: <b>Perfil › Dados pessoais</b> e <b>Perfil › Dados do seu corpo</b>, em Editar.</li>
     <li>No app: <b>Perfil › Dados de saúde › Gerenciar</b>.</li>
     <li>No Android: abra o <b>Health Connect</b>, toque em <b>Permissões de apps</b> e escolha Treinaço.</li>
     <li>Em <b>Perfil › Excluir conta</b>, todos os seus dados são apagados, incluindo esses resumos. Sem o app, veja como em <a href="https://treinaco.app/excluir-conta.html">Excluir sua conta</a>.</li>
