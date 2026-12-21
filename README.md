@@ -10,3 +10,10 @@ Site do Treinaço, publicado pelo GitHub Pages.
 - `robots.txt` e `sitemap.xml`: o convite (`/c/`) fica fora dos buscadores.
 
 A fonte fica na pasta `site/` do repositório do app; este repositório é só a cópia publicada.
+
+## Versão dos arquivos da página inicial
+
+Depois de mudar `assets/landing/landing.css`, `parallax.css` ou `landing.js`,
+rode `python3 ferramentas/versao.py`. Ele coloca `?v=<hash>` nos links do
+`index.html`, para quem já visitou o site receber os arquivos novos em vez dos
+que estão no cache do navegador.
