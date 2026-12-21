@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /c/
+Disallow: /lab/
+Disallow: /nova/
+
+Sitemap: https://treinaco.app/sitemap.xml

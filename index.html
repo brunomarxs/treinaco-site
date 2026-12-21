@@ -1,48 +1,298 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
-<title>Treinaço</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Treinaço: seu treino da academia no bolso</title>
+<meta name="description" content="Importe a ficha da academia em PDF ou Word, marque as séries com descanso automático, guarde as cargas e veja a sua evolução. Grátis e sem anúncios, para quem treina e para personal trainers.">
+<link rel="canonical" href="https://treinaco.app/">
+<meta name="theme-color" content="#0D0A09">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Treinaço">
+<meta property="og:url" content="https://treinaco.app/">
+<meta property="og:title" content="Treinaço: seu treino da academia no bolso">
+<meta property="og:description" content="Importe a ficha, marque as séries e veja a carga subir. Grátis e sem anúncios.">
+<meta property="og:image" content="https://treinaco.app/assets/landing/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Treinaço: seu treino da academia, no bolso. Telas do app com o treino de hoje.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; background: #0D0A09; color: #F6EFE9; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 480px; margin: 0 auto; padding: calc(40px + env(safe-area-inset-top)) 24px calc(40px + env(safe-area-inset-bottom)); }
-  .logo { display: block; max-width: 100%; height: auto; }
-  .eyebrow { font: 500 11px/1.3 ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; color: #A39791; margin: 18px 0 0; }
-  h1 { font-size: 32px; line-height: 1.1; letter-spacing: -.01em; margin: 8px 0 12px; }
-  p { color: #E6DDD6; margin: 0 0 14px; }
-  .muted { color: #A39791; font-size: 15px; }
-  .btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 58px; padding: 14px 20px; border-radius: 18px; border: 1px solid #3A2F2A; background: #171210; color: #F6EFE9; font-family: inherit; font-size: 17px; font-weight: 700; line-height: 1.2; text-decoration: none; cursor: pointer; margin-top: 12px; }
-  .btn.primary { background: #FF4321; border-color: #FF4321; color: #0D0A09; font-weight: 800; }
-  .card { background: #171210; border: 1px solid #241C19; border-radius: 18px; padding: 16px 18px; margin-top: 24px; }
-  .card b { color: #F6EFE9; }
-  ol { margin: 8px 0 0; padding-left: 22px; color: #E6DDD6; }
-  li { margin: 6px 0; }
-  .warn { display: none; background: rgb(255 138 30 / .12); border: 1px solid rgb(255 138 30 / .4); color: #FFD25A; border-radius: 14px; padding: 12px 14px; margin: 0 0 16px; font-size: 15px; }
-  .noapp .warn { display: block; }
-  [data-show], [hidden] { display: none !important; }
-  [data-state="android"] [data-show~="android"], [data-state="ios"] [data-show~="ios"], [data-state="desktop"] [data-show~="desktop"], [data-state="bad"] [data-show~="bad"] { display: block !important; }
-  .noapp [data-hide~="noapp"] { display: none !important; }
-  .qr { background: #FFFFFF; border-radius: 18px; padding: 14px; width: 220px; height: 220px; margin: 6px 0 18px; box-sizing: border-box; }
-  .qr svg { display: block; width: 100%; height: 100%; }
-  .official { margin-top: 14px; font-size: 13px; color: #A39791; }
-  .official b { color: #E6DDD6; font-weight: 600; }
-  footer { margin-top: 36px; font-size: 13px; color: #7A6E68; }
-  footer a { color: #A39791; }
-</style>
+<link rel="preload" href="/assets/landing/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/landing/img/tela-inicio-390.webp 390w, /assets/landing/img/tela-inicio-780.webp 780w" imagesizes="(min-width: 960px) 290px, 52vw" fetchpriority="high">
+<link rel="stylesheet" href="/assets/landing/landing.css">
+<script src="/assets/landing/landing.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Treinaço","applicationCategory":"HealthApplication","operatingSystem":"Android, Web","url":"https://treinaco.app/","description":"Seu treino da academia no celular: importe a ficha, marque as séries com descanso automático e acompanhe a evolução das cargas.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"inLanguage":"pt-BR"}</script>
 </head>
 <body>
-<main>
-  <h1 style="margin:0 0 20px"><svg class="logo" viewBox="21.30 19.00 303.66 73.82" width="240" height="58.3" role="img" aria-label="Treinaço"><defs><linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="0" y1="79" x2="0" y2="21"><stop offset="0" stop-color="#7A1410"/><stop offset=".35" stop-color="#FF4321"/><stop offset=".68" stop-color="#FF8A1E"/><stop offset=".9" stop-color="#FFD25A"/><stop offset="1" stop-color="#FFF1C9"/></linearGradient></defs><path d="M25.022 21 L77.022 21 L75.303 35 L56.303 35 L50.9 79 L36.9 79 L42.303 35 L23.303 35 Z" fill="url(#tg)"/><path d="M59.66001968867054 79.0 63.29051358544762 49.432H73.48251358544762L73.73118314013924 54.248000000000005H74.23518314013924Q75.53984087950893 52.288 77.20311145854131 51.056Q78.86638203757369 49.824 80.67114139167931 49.263999999999996Q82.47590074578494 48.704 84.21190074578493 48.704Q85.44390074578493 48.704 86.45927293955324 48.872Q87.47464513332156 49.04 88.43451358544763 49.432L87.29310830729422 58.727999999999994H81.52510830729422Q79.78910830729421 58.727999999999994 78.43578692089388 59.26Q77.08246553449354 59.792 76.12901260021926 60.716Q75.17555966594496 61.64 74.6008511192073 62.9Q74.02614257246964 64.16 73.84049231638446 65.672L72.20401968867054 79.0ZM106.45750846374378 79.672Q100.12950846374378 79.672 95.5409105906501 78.048Q90.95231271755641 76.424 88.71518274530601 72.98Q86.47805277305562 69.536 87.13126663705907 64.216Q87.7707286302414 59.007999999999996 90.82559865799101 55.564Q93.88046868574061 52.120000000000005 98.73474674805749 50.44Q103.58902481037437 48.76 109.69302481037437 48.76Q116.07702481037437 48.76 120.52562268346804 50.384Q124.97422055656173 52.007999999999996 127.07478849651741 55.424Q129.1753564364731 58.84 128.51526663705909 64.216L128.2539810914577 66.344H99.97398109145769Q99.83157148126688 68.416 100.61167309600282 69.816Q101.39177471073874 71.216 103.12926348581199 71.888Q104.86675226088524 72.56 107.44275226088524 72.56Q109.12275226088524 72.56 110.48000787334861 72.224Q111.83726348581199 71.888 112.8054608076229 71.30000000000001Q113.77365812943381 70.712 114.31104528977113 69.98400000000001Q114.84843245010843 69.256 114.94469554585632 68.472H127.93669554585631Q127.59289877532818 71.272 125.73905119743208 73.372Q123.88520361953599 75.472 120.94130523427192 76.872Q117.99740684900786 78.272 114.27145765637582 78.97200000000001Q110.54550846374377 79.672 106.45750846374378 79.672ZM100.73132650333508 60.632H115.51532650333507Q115.63221740531465 59.68 115.28735643647309 58.84Q114.94249546763153 58.0 114.15700669255827 57.328Q113.37151791748502 56.656 112.15964946535897 56.263999999999996Q110.94778101323291 55.872 109.37978101323291 55.872Q106.9157810132329 55.872 105.15670775601143 56.516Q103.39763449878997 57.16 102.283553758284 58.251999999999995Q101.16947301777802 59.344 100.73132650333508 60.632ZM135.1328215809025 45.96 136.06107286132846 38.4H148.60507286132847L147.6768215809025 45.96ZM131.07601968867053 79.0 134.70651358544762 49.432H147.2505135854476L143.62001968867054 79.0ZM149.34001968867057 79.0 152.97051358544763 49.432H163.16251358544764L163.41118314013926 54.248000000000005H163.91518314013925Q165.66784087950893 52.288 167.85967349083603 51.083999999999996Q170.05150610216313 49.879999999999995 172.44426545626874 49.31999999999999Q174.83702481037437 48.76 177.2450248103744 48.76Q181.6690248103744 48.76 184.43368845740503 50.188Q187.19835210443568 51.616 188.331679398497 54.472Q189.4650066925583 57.328 188.9493115367661 61.528L186.80401968867056 79.0H174.26001968867055L176.2196612806809 63.04Q176.36405592430273 61.864000000000004 176.15526072939815 60.828Q175.94646553449354 59.792 175.36385269483085 59.064Q174.78123985516817 58.336 173.79680937074738 57.916Q172.8123788863266 57.495999999999995 171.3563788863266 57.495999999999995Q169.34037888632662 57.495999999999995 167.70067782287344 58.308Q166.0609767594203 59.120000000000005 165.01764040645094 60.548Q163.9743040534816 61.976 163.74739818493305 63.824L161.88401968867055 79.0ZM204.1455084637438 79.672Q201.2895084637438 79.672 198.87364001161774 79.28Q196.45777155949168 78.888 194.75810042917652 77.908Q193.05842929886137 76.928 192.26014532888354 75.22Q191.46186135890568 73.512 191.7919062586127 70.824Q192.22509018947812 67.29599999999999 194.35206183196368 65.252Q196.4790334744492 63.208 200.07136234413406 62.228Q203.6636912138189 61.248000000000005 208.4860708908717 60.968Q213.30845056792452 60.688 219.18845056792452 60.688L219.2640858574407 60.072Q219.44973611352592 58.56 218.77918904780017 57.636Q218.10864198207446 56.712 216.73221149765368 56.292Q215.35578101323293 55.872 213.39578101323292 55.872Q212.21978101323293 55.872 210.73971523929595 56.068Q209.25964946535896 56.263999999999996 208.13032807895863 56.796Q207.0010066925583 57.328 206.8703639197576 58.391999999999996L206.84286017811536 58.616H194.07486017811536Q194.0463639197576 58.391999999999996 194.063553758284 58.251999999999995Q194.0807435968104 58.111999999999995 194.10824733845266 57.888Q194.4314163027491 55.256 196.89782591293994 53.184Q199.36423552313073 51.111999999999995 203.87663016675253 49.93599999999999Q208.38902481037437 48.76 214.77302481037438 48.76Q220.65302481037438 48.76 224.64869594068955 49.739999999999995Q228.6443670710047 50.72 230.5390815254033 52.848Q232.4337959798019 54.976 231.9937361135259 58.56L230.63917683764507 69.592Q230.52916187107604 70.488 230.89808861385458 71.132Q231.26701535663312 71.776 232.1630153566331 71.776H235.24301535663312L234.41102717195503 78.552Q233.3548956240811 78.944 231.37820204391244 79.30799999999999Q229.40150846374377 79.672 227.27350846374378 79.672Q224.24950846374378 79.672 222.41082985014413 79.14Q220.57215123654447 78.608 219.6741662031135 77.712Q218.77618116968247 76.816 218.45882394248318 75.752H218.01082394248317Q216.24242929886137 76.928 214.14441433229234 77.824Q212.04639936572335 78.72 209.57995391473355 79.196Q207.11350846374378 79.672 204.1455084637438 79.672ZM208.76387632547468 72.616Q209.6038763254747 72.616 211.08394209941167 72.42Q212.56400787334863 72.224 214.16589129204368 71.72Q215.76777471073876 71.216 216.9349137418972 70.376Q218.10205277305562 69.536 218.26707522290914 68.19200000000001L218.4939810914577 66.344Q213.6219810914577 66.344 210.5115356404679 66.82Q207.40109018947814 67.29599999999999 205.8979511583197 68.136Q204.39481212716126 68.976 204.25041748353945 70.152Q204.11977471073874 71.216 204.75445332433839 71.74799999999999Q205.38913193793806 72.28 206.48850413170635 72.44800000000001Q207.58787632547467 72.616 208.76387632547468 72.616ZM256.1775084637438 79.672Q250.0735084637438 79.672 245.63522449376595 77.964Q241.1969405237881 76.256 238.98437258383242 72.84Q236.77180464387675 69.424 237.41126663705907 64.216Q238.0507286302414 59.007999999999996 241.10559865799098 55.564Q244.1604686857406 52.120000000000005 249.01474674805746 50.44Q253.86902481037436 48.76 259.97302481037434 48.76Q264.11702481037435 48.76 267.66076171462646 49.544Q271.20449861887863 50.328 273.8085344596776 51.924Q276.41257030047655 53.519999999999996 277.68834304552763 55.9Q278.9641157905787 58.28 278.5790634075872 61.416H265.8670634075872Q266.03208585744073 60.072 265.2141665979467 58.980000000000004Q264.39624733845267 57.888 262.8198826279688 57.272Q261.243517917485 56.656 259.00351791748506 56.656Q256.259517917485 56.656 254.43462701550547 57.608000000000004Q252.6097361135259 58.56 251.62977195432487 60.156Q250.64980779512382 61.751999999999995 250.4160259911647 63.656L250.27850728295346 64.776Q250.0447254789943 66.68 250.66076131979327 68.27600000000001Q251.27679716059225 69.872 252.9799062586127 70.824Q254.68301535663312 71.776 257.65101535663314 71.776Q259.8910153566331 71.776 261.6569645492651 71.076Q263.42291374189716 70.376 264.48443245010844 69.256Q265.54595115831967 68.136 265.6903458019415 66.96H277.8983458019415Q277.4995415481289 70.208 275.63587632547467 72.616Q273.7722111028205 75.024 270.8076849113247 76.592Q267.843158719829 78.16 264.0823335917864 78.916Q260.3215084637438 79.672 256.1775084637438 79.672ZM255.20119731704182 90.816Q252.7931973170418 90.816 250.22013902638935 90.564Q247.64708073573686 90.312 246.2392122836108 89.92L246.6311406020129 86.728H254.13514060201288Q255.19914060201287 86.728 255.89176840824456 86.56Q256.58439621447627 86.392 256.69441118104527 85.496Q256.7975502122037 84.656 256.3244919215512 84.404Q255.85143363089875 84.152 254.56343363089877 84.152H251.48343363089876L253.72818116968247 76.816H259.94418116968245L258.6297416263536 80.68Q260.01598975553253 80.792 261.26666836913216 81.324Q262.51734698273185 81.856 263.25470420993116 82.91999999999999Q263.9920614371305 83.984 263.7720315039924 85.776Q263.58638124790724 87.288 262.65061441051716 88.29599999999999Q261.71484757312703 89.304 260.3895261867267 89.836Q259.0642048003263 90.368 257.69270105868407 90.592Q256.3211973170418 90.816 255.20119731704182 90.816ZM300.25750846374376 79.672Q294.1535084637438 79.672 289.71522449376596 77.964Q285.2769405237881 76.256 283.06437258383244 72.84Q280.85180464387673 69.424 281.491266637059 64.216Q282.1307286302414 59.007999999999996 285.18559865799097 55.564Q288.24046868574055 52.120000000000005 293.09474674805745 50.44Q297.94902481037434 48.76 304.0530248103743 48.76Q310.1570248103743 48.76 314.59874674805747 50.44Q319.04046868574056 52.120000000000005 321.249598657991 55.564Q323.45872863024135 59.007999999999996 322.81926663705906 64.216Q322.1798046438767 69.424 319.1283725838324 72.84Q316.07694052378804 76.256 311.21922449376586 77.964Q306.36150846374375 79.672 300.25750846374376 79.672ZM301.2270153566331 71.776Q303.9710153566331 71.776 305.7959062586126 70.824Q307.6207971605922 69.872 308.60076131979326 68.27600000000001Q309.5807254789943 66.68 309.8145072829534 64.776L309.95202599116465 63.656Q310.1858077951238 61.751999999999995 309.59777195432486 60.156Q309.0097361135259 58.56 307.4186270155054 57.608000000000004Q305.827517917485 56.656 303.083517917485 56.656Q300.339517917485 56.656 298.5146270155054 57.608000000000004Q296.6897361135259 58.56 295.7097719543249 60.156Q294.7298077951238 61.751999999999995 294.4960259911647 63.656L294.35850728295344 64.776Q294.12472547899426 66.68 294.71276131979323 68.27600000000001Q295.3007971605922 69.872 296.8919062586126 70.824Q298.4830153566331 71.776 301.2270153566331 71.776Z" fill="#F6EFE9"/></svg></h1>
-  <p>Treino é calor. Cada série aquece, cada descanso fortalece.</p>
-  <p class="muted">Monte a sua sequência A, B, C, anote as cargas e acompanhe a evolução. Se você é personal, monte o treino dos seus alunos e envie pelo WhatsApp.</p>
-  <footer><a href="/privacidade.html">Privacidade e dados de saúde</a></footer>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<svg class="sr" aria-hidden="true" focusable="false"><defs><linearGradient id="calor" x1="50" y1="79" x2="50" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7A1410"/><stop offset=".35" stop-color="#FF4321"/><stop offset=".68" stop-color="#FF8A1E"/><stop offset=".9" stop-color="#FFD25A"/><stop offset="1" stop-color="#FFF1C9"/></linearGradient></defs></svg>
+
+<header class="topo" id="topo-barra">
+  <nav class="nav wrap" aria-label="Principal">
+    <a class="marca" href="#inicio" aria-label="Treinaço, início">
+      <svg class="marca-t" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#171210" stroke="#3A2F2A" stroke-width="2"/><g transform="translate(3.6 0) skewX(-7)"><path d="M24,21 H76 V35 H57 V79 H43 V35 H24 Z" fill="url(#calor)"/></g></svg>
+      <span>Treinaço</span>
+    </a>
+    <div class="menu" id="menu">
+      <a href="#funcoes">Funções</a>
+      <a href="#personal">Para personais</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a class="btn btn-p menu-cta" href="/baixar/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar grátis</a>
+    </div>
+    <a class="btn btn-p btn-sm nav-cta" href="/baixar/">Baixar</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<!-- topo da página -->
+<section class="hero" id="inicio">
+  <div class="hero-brilho" aria-hidden="true"></div>
+  <div class="wrap hero-grade">
+    <div class="hero-texto">
+      <p class="selo intro d1">Grátis · sem anúncios</p>
+      <h1 class="intro d2">Seu treino da academia, no bolso.</h1>
+      <p class="lead intro d3">Mande a ficha em PDF ou Word e o Treinaço monta o treino. Na academia, é só marcar as séries: o descanso conta sozinho, a carga fica salva e você vê a sua evolução semana a semana.</p>
+      <div class="acoes intro d4">
+        <a class="btn btn-p btn-lg" href="/baixar/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar o Treinaço</a>
+        <a class="btn btn-s btn-lg" href="/app/">Usar no iPhone</a>
+      </div>
+      <ul class="checks intro d5">
+        <li><svg class="ico ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Android e iPhone</li>
+        <li><svg class="ico ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Grátis para quem treina</li>
+        <li><svg class="ico ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Com ou sem personal</li>
+      </ul>
+    </div>
+    <div class="hero-visual">
+      <div class="trio">
+        <img class="tel tel-e" src="/assets/landing/img/tela-treino-390.webp" srcset="/assets/landing/img/tela-treino-390.webp 390w, /assets/landing/img/tela-treino-780.webp 780w" sizes="(min-width: 960px) 220px, 40vw" width="390" height="844" alt="Treino em andamento, com as séries marcadas">
+        <img class="tel tel-d" src="/assets/landing/img/tela-parabens-390.webp" srcset="/assets/landing/img/tela-parabens-390.webp 390w, /assets/landing/img/tela-parabens-780.webp 780w" sizes="(min-width: 960px) 220px, 40vw" width="390" height="844" alt="Parabéns ao concluir o treino">
+        <img class="tel tel-c" src="/assets/landing/img/tela-inicio-390.webp" srcset="/assets/landing/img/tela-inicio-390.webp 390w, /assets/landing/img/tela-inicio-780.webp 780w" sizes="(min-width: 960px) 290px, 52vw" width="390" height="844" fetchpriority="high" alt="Tela inicial do Treinaço com o treino de hoje">
+        <div class="chip chip-a"><svg class="ico azul" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><span><small>Descanso</small><b class="mono">01:28</b></span></div>
+        <div class="chip chip-b"><span class="ok-q"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><small>Carga salva</small><b>40 kg · série 2</b></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- benefícios -->
+<section class="beneficios" aria-label="Por que usar">
+  <div class="wrap grade-4">
+    <div class="benef spot reveal d1">
+      <svg class="ico ic-g" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 18v-6M9 15l3-3 3 3"/></svg>
+      <h3>A ficha vira app</h3>
+      <p>Importe o PDF ou o Word da academia. O app separa os treinos A, B, C para você revisar.</p>
+    </div>
+    <div class="benef spot reveal d2">
+      <svg class="ico ic-g" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg>
+      <h3>Descanso no tempo certo</h3>
+      <p>Marcou a série, o cronômetro começa. O celular avisa quando o descanso acabar.</p>
+    </div>
+    <div class="benef spot reveal d3">
+      <svg class="ico ic-g" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></svg>
+      <h3>A carga não se perde</h3>
+      <p>A carga de cada série fica gravada e aparece no próximo treino. Nada de caderninho.</p>
+    </div>
+    <div class="benef spot reveal d4">
+      <svg class="ico ic-g" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+      <h3>Evolução na tela</h3>
+      <p>Gráfico de carga por exercício, frequência por semana e recordes comemorados.</p>
+    </div>
+  </div>
+</section>
+
+<!-- faixa com foto -->
+<section class="faixa" aria-label="Feito para a academia">
+  <img class="faixa-foto fade" src="/assets/landing/img/foto-rosca-900.webp" srcset="/assets/landing/img/foto-rosca-900.webp 900w, /assets/landing/img/foto-rosca-1800.webp 1800w" sizes="100vw" width="1800" height="1105" loading="lazy" alt="Homem de costas fazendo rosca com halter numa academia">
+  <div class="faixa-veu" aria-hidden="true"></div>
+  <div class="wrap faixa-texto reveal">
+    <p class="olho">Feito para quem treina</p>
+    <h2 class="h-xl">Você treina. O app anota.</h2>
+    <p class="lead">Foque na série. O Treinaço cuida do resto: a carga, o descanso e a sequência dos treinos.</p>
+  </div>
+</section>
+
+<!-- funções -->
+<section class="funcoes wrap" id="funcoes">
+
+  <article class="func">
+    <div class="func-texto reveal">
+      <p class="olho">01 · Importar</p>
+      <h2 class="h-l">Mande a ficha. O Treinaço monta o treino.</h2>
+      <p class="corpo">Envie a ficha que o seu professor passou e, em segundos, ela vira um treino de verdade no celular, pronto para usar na academia.</p>
+      <ul class="lista">
+        <li>PDF, Word (DOCX) ou DOC</li>
+        <li>Separa os dias A, B, C e os grupamentos</li>
+        <li>Você revisa nomes, séries e cargas antes de salvar</li>
+        <li>Sem ficha? Monte do zero, escolhendo por grupamento</li>
+      </ul>
+    </div>
+    <div class="func-visual reveal d2">
+      <img class="tel tilt fade" src="/assets/landing/img/tela-importar-390.webp" srcset="/assets/landing/img/tela-importar-390.webp 390w, /assets/landing/img/tela-importar-780.webp 780w" sizes="300px" width="390" height="844" loading="lazy" alt="Revisão da ficha importada: 10 exercícios em 3 dias">
+    </div>
+  </article>
+
+  <article class="func rev">
+    <div class="func-texto reveal">
+      <p class="olho">02 · Treinar</p>
+      <h2 class="h-l">Série por série, sem se perder.</h2>
+      <p class="corpo">O app sabe qual é o treino de hoje e segue a sua sequência. Marque cada série: o descanso começa sozinho e a carga fica gravada para a próxima vez.</p>
+      <ul class="lista">
+        <li>Sequência A → B → C automática</li>
+        <li>Descanso com ±15 s e aviso no celular, mesmo bloqueado</li>
+        <li>Vídeo do exercício a um toque</li>
+      </ul>
+    </div>
+    <div class="func-visual duo reveal d2">
+      <img class="tel tilt fade" src="/assets/landing/img/tela-treino-390.webp" srcset="/assets/landing/img/tela-treino-390.webp 390w, /assets/landing/img/tela-treino-780.webp 780w" sizes="(min-width: 900px) 260px, 44vw" width="390" height="844" loading="lazy" alt="Treino em andamento com séries marcadas e cargas">
+      <img class="tel tilt desce fade frio" src="/assets/landing/img/tela-descanso-390.webp" srcset="/assets/landing/img/tela-descanso-390.webp 390w, /assets/landing/img/tela-descanso-780.webp 780w" sizes="(min-width: 900px) 260px, 44vw" width="390" height="844" loading="lazy" alt="Descanso em tela cheia com cronômetro">
+    </div>
+  </article>
+
+  <article class="func">
+    <div class="func-texto reveal">
+      <p class="olho">03 · Evoluir</p>
+      <h2 class="h-l">Veja a carga subir.</h2>
+      <p class="corpo">Cada treino concluído entra no histórico. O Treinaço mostra a carga de cada exercício ao longo do tempo, quantos dias você treinou por semana e comemora cada recorde.</p>
+      <ul class="lista">
+        <li>Gráfico de carga por exercício</li>
+        <li>Frequência por semana e calendário de treinos</li>
+        <li>Resumo no fim de cada treino: duração, séries e recordes</li>
+      </ul>
+    </div>
+    <div class="func-visual duo reveal d2">
+      <img class="tel tilt fade" src="/assets/landing/img/tela-evolucao-390.webp" srcset="/assets/landing/img/tela-evolucao-390.webp 390w, /assets/landing/img/tela-evolucao-780.webp 780w" sizes="(min-width: 900px) 260px, 44vw" width="390" height="844" loading="lazy" alt="Evolução de carga: gráfico subindo de 40 para 50 kg">
+      <img class="tel tilt desce fade verde" src="/assets/landing/img/tela-parabens-390.webp" srcset="/assets/landing/img/tela-parabens-390.webp 390w, /assets/landing/img/tela-parabens-780.webp 780w" sizes="(min-width: 900px) 260px, 44vw" width="390" height="844" loading="lazy" alt="Parabéns: treino concluído com recorde de carga">
+    </div>
+  </article>
+
+  <article class="func rev">
+    <div class="func-texto reveal">
+      <p class="olho">04 · Cardio</p>
+      <h2 class="h-l">Cardio no fim do treino, do seu jeito.</h2>
+      <p class="corpo">Bike, elíptico, esteira ou outra atividade: escolha e marque os minutos. O dia só de cardio também conta na sua semana.</p>
+      <ul class="lista">
+        <li>O tempo combinado com o personal aparece no treino</li>
+        <li>Relógio ou pulseira? Leia os dados do Health Connect (Android, opcional)</li>
+      </ul>
+    </div>
+    <div class="func-visual reveal d2">
+      <img class="tel tilt fade" src="/assets/landing/img/tela-cardio-390.webp" srcset="/assets/landing/img/tela-cardio-390.webp 390w, /assets/landing/img/tela-cardio-780.webp 780w" sizes="300px" width="390" height="844" loading="lazy" alt="Cardio no fim do treino: esteira, 30 minutos">
+    </div>
+  </article>
+
+  <div class="cta-card spot reveal">
+    <img class="fade" src="/assets/landing/img/foto-halter-240.webp" srcset="/assets/landing/img/foto-halter-240.webp 240w, /assets/landing/img/foto-halter-480.webp 480w" sizes="88px" width="240" height="300" loading="lazy" alt="">
+    <p>Pronto para largar o papel?</p>
+    <a class="btn btn-p" href="/baixar/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar grátis</a>
+  </div>
+</section>
+
+<!-- personal -->
+<section class="personal" id="personal">
+  <div class="wrap">
+    <div class="personal-topo">
+      <div class="reveal">
+        <p class="olho">Para personal trainers</p>
+        <h2 class="h-l h-xl-md">Todos os seus alunos num só lugar.</h2>
+        <p class="corpo">Monte e edite o treino de cada aluno pelo celular e mande o convite pelo WhatsApp. O aluno recebe na hora, e você acompanha quem está treinando.</p>
+      </div>
+      <img class="personal-foto reveal d2" src="/assets/landing/img/foto-personal-700.webp" srcset="/assets/landing/img/foto-personal-700.webp 700w, /assets/landing/img/foto-personal-1400.webp 1400w" sizes="(min-width: 900px) 520px, 100vw" width="1400" height="933" loading="lazy" alt="Personal trainer corrigindo a postura de uma aluna no avanço com halteres">
+    </div>
+    <div class="cartoes" role="list">
+      <figure class="cartao spot reveal d1" role="listitem">
+        <figcaption><b>Monte pelo celular</b><span>Exercícios, séries, cargas e orientações. Editou, o aluno já recebe.</span></figcaption>
+        <img class="fade" src="/assets/landing/img/tela-montar-390.webp" srcset="/assets/landing/img/tela-montar-390.webp 390w, /assets/landing/img/tela-montar-780.webp 780w" sizes="260px" width="390" height="844" loading="lazy" alt="Montando o treino da aluna Ana no celular">
+      </figure>
+      <figure class="cartao spot reveal d2" role="listitem">
+        <figcaption><b>Convite pelo WhatsApp</b><span>Um link e pronto. O aluno abre, cria a conta e o treino já está lá.</span></figcaption>
+        <img class="fade" src="/assets/landing/img/tela-convite-390.webp" srcset="/assets/landing/img/tela-convite-390.webp 390w, /assets/landing/img/tela-convite-780.webp 780w" sizes="260px" width="390" height="844" loading="lazy" alt="Tela do convite com o botão Enviar pelo WhatsApp">
+      </figure>
+      <figure class="cartao spot reveal d3" role="listitem">
+        <figcaption><b>Frequência de cada aluno</b><span>Quando treinou, qual treino fez e se fez o cardio, com a permissão do aluno.</span></figcaption>
+        <img class="fade" src="/assets/landing/img/tela-frequencia-390.webp" srcset="/assets/landing/img/tela-frequencia-390.webp 390w, /assets/landing/img/tela-frequencia-780.webp 780w" sizes="260px" width="390" height="844" loading="lazy" alt="Frequência de 8 semanas da aluna e cardio nos últimos treinos">
+      </figure>
+    </div>
+    <div class="grade-3 extras">
+      <div class="extra reveal d1"><span class="ic-q"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></span><p><b>Radar de faltas.</b> Veja quem está sumindo antes de desistir, com resumo da semana toda segunda.</p></div>
+      <div class="extra reveal d2"><span class="ic-q"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><p><b>Selo de personal verificado.</b> A gente confere o seu CREF e o selo aparece para os alunos.</p></div>
+      <div class="extra reveal d3"><span class="ic-q"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></svg></span><p><b>1 aluno grátis.</b> Para mais alunos, o Plano Personal libera alunos sem limite. Para o aluno, é sempre grátis.</p></div>
+    </div>
+    <div class="personal-cta reveal">
+      <a class="btn btn-p btn-lg" href="/baixar/">Começar 14 dias grátis</a>
+      <p>Sem cartão. Durante o piloto, não há cobrança.</p>
+    </div>
+  </div>
+</section>
+
+<!-- privacidade -->
+<section class="privacidade wrap" id="privacidade">
+  <div class="reveal">
+    <p class="olho">Privacidade</p>
+    <h2 class="h-l">Seus dados são seus.</h2>
+    <p class="corpo">Cada pessoa só vê os próprios dados. <a href="/privacidade.html">Leia a política de privacidade</a>.</p>
+  </div>
+  <ul class="priv-lista">
+    <li class="spot reveal d1"><b>Sem anúncios</b><span>Nada de propaganda no meio do treino.</span></li>
+    <li class="spot reveal d2"><b>Você decide o que o personal vê</b><span>Só os treinos, se você autorizar. Nunca saúde, peso ou medidas.</span></li>
+    <li class="spot reveal d3"><b>Health Connect opcional</b><span>Só leitura, só com a sua permissão. Desliga quando quiser.</span></li>
+    <li class="spot reveal d4"><b>Exclua quando quiser</b><span>A conta e os dados saem pelo próprio app.</span></li>
+  </ul>
+</section>
+
+<!-- dúvidas -->
+<section class="duvidas" id="duvidas">
+  <div class="wrap estreito">
+    <h2 class="h-l reveal">Dúvidas</h2>
+    <div class="faq">
+      <details class="reveal" open><summary>O Treinaço é grátis?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Sim. Para quem treina, é grátis e sem anúncios. Só o personal que acompanha mais de um aluno usa o Plano Personal, que começa com 14 dias grátis.</p></div></details>
+      <details class="reveal"><summary>Funciona no iPhone?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Sim, pela versão web: abra <a href="/app/">treinaco.app/app</a> no Safari e adicione à Tela de Início. No Android, baixe o app.</p></div></details>
+      <details class="reveal"><summary>Preciso ter personal?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Não. Importe a ficha que você já tem ou monte o treino do zero. Se tiver personal, ele pode montar e acompanhar os seus treinos pelo app.</p></div></details>
+      <details class="reveal"><summary>Que arquivos a importação aceita?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>PDF, DOCX e DOC. Depois de ler, o app mostra os treinos A, B, C para você revisar antes de salvar.</p></div></details>
+      <details class="reveal"><summary>O personal vê tudo o que eu faço?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Só se você autorizar: os dias em que treinou, qual treino fez e quantas séries concluiu. Ele nunca vê seus dados de saúde, peso ou medidas.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- chamada final -->
+<section class="final" id="baixar">
+  <img class="final-foto fade" src="/assets/landing/img/foto-academia-900.webp" srcset="/assets/landing/img/foto-academia-900.webp 900w, /assets/landing/img/foto-academia-1800.webp 1800w" sizes="100vw" width="1800" height="1200" loading="lazy" alt="">
+  <div class="final-veu" aria-hidden="true"></div>
+  <div class="wrap estreito final-texto reveal">
+    <svg class="final-t" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#171210" stroke="#3A2F2A" stroke-width="2"/><g transform="translate(3.6 0) skewX(-7)"><path d="M24,21 H76 V35 H57 V79 H43 V35 H24 Z" fill="url(#calor)"/></g></svg>
+    <h2 class="h-xxl">Bora treinar?</h2>
+    <p class="lead">Baixe o Treinaço e leve a sua ficha para a academia no celular. Leva um minuto.</p>
+    <div class="acoes centro">
+      <a class="btn btn-p btn-lg" href="/baixar/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar o Treinaço</a>
+      <a class="btn btn-s btn-lg" href="/app/">Usar no iPhone</a>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer class="rodape">
+  <div class="wrap rodape-grade">
+    <div>
+      <p class="rodape-marca">Treinaço</p>
+      <p class="aviso">O Treinaço não substitui a orientação de um profissional de educação física. Em caso de dúvida sobre a sua saúde, procure um médico antes de começar.</p>
+      <p class="creditos">Fotos: Luke Witter, Alef Morais e Salman Sidheek, via Unsplash; Getty Images, via Unsplash+.</p>
+    </div>
+    <nav aria-label="Rodapé">
+      <a href="/baixar/">Baixar</a>
+      <a href="/privacidade.html">Privacidade</a>
+      <a href="/excluir-conta.html">Excluir conta</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="flutuante" href="/baixar/" aria-hidden="true" tabindex="-1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Baixar grátis</a>
 </body>
 </html>
