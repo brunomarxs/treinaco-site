@@ -235,7 +235,8 @@ details[open] .mais{transform:rotate(45deg)}
 .rodape-grade>div{flex:1 1 300px}
 .rodape-marca{font-weight:800;font-stretch:125%;font-size:18px}
 .aviso{margin-top:8px;max-width:460px;font-size:13px;line-height:1.6;color:var(--mute)}
-.creditos{margin-top:10px;font-size:12px;color:var(--mute)}
+.feito{margin-top:14px;font-size:14px;color:var(--ink2)}
+.coracao{display:inline-block;width:1.05em;height:1.05em;vertical-align:-.16em;fill:var(--acc)}
 .rodape nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px}
 .rodape nav a{padding:10px 0;color:var(--ink2);text-decoration:none;transition:color .2s}
 .rodape nav a:hover{color:var(--acc2)}
