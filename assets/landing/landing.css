@@ -159,7 +159,7 @@ h1{font-size:clamp(40px,5.2vw,72px)}
 @media (min-width:900px){.func{grid-template-columns:1fr 1fr}.func.rev .func-texto{order:2}}
 .lista{display:grid;gap:12px;margin:24px 0 0;padding:0;list-style:none;font-size:16px;line-height:1.5}
 .lista li{position:relative;padding-left:34px}
-.lista li::before{content:"";position:absolute;left:0;top:0;width:22px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FF4321' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.lista li::before{content:"";position:absolute;left:0;top:0;width:22px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234CD38A' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
 .func-visual{display:flex;justify-content:center;align-items:flex-start;gap:clamp(14px,3vw,28px);perspective:1000px}
 .func-visual>.tel{max-width:300px}
 .duo>.tel{width:46%;max-width:270px}
