@@ -6,6 +6,7 @@ Site do Treinaço, publicado pelo GitHub Pages.
 - `/.well-known/assetlinks.json`: autoriza o Android a abrir os links do convite direto no app (pacotes `app.boratreinar` e `app.treinaco.lab`, mesma chave de assinatura).
 - `/` (`index.html`): landing page. Estilo, script, fontes, telas do app e fotos em `/assets/landing/` (sem bibliotecas; CSP sem nada inline). `/nova/` só redireciona para `/`.
 - `/privacidade.html`: política de privacidade.
+- `/assets/guard.js`: carregado no início da página inicial, do convite e do download; esconde a página se ela for aberta dentro de outro site (o app web já faz o mesmo em `webguard.js`).
 - `robots.txt` e `sitemap.xml`: o convite (`/c/`) fica fora dos buscadores.
 
 A fonte fica na pasta `site/` do repositório do app; este repositório é só a cópia publicada.
