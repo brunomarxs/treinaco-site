@@ -4,7 +4,7 @@ Site do Treinaço, publicado pelo GitHub Pages.
 
 - `/c/#TOKEN` e `/lab/c/#TOKEN`: página do convite do personal (app oficial e Treinaço Lab). O token fica depois do `#`, então não chega a nenhum servidor.
 - `/.well-known/assetlinks.json`: autoriza o Android a abrir os links do convite direto no app (pacotes `app.boratreinar` e `app.treinaco.lab`, mesma chave de assinatura).
-- `/` (`index.html`): landing page. Estilo, script, fontes, telas do app e fotos em `/assets/landing/` (sem bibliotecas; CSP sem nada inline). `/nova/` só redireciona para `/`.
+- `/` (`index.html`): landing page. Estilo, script, fontes, telas do app e fotos em `/assets/landing/` (sem bibliotecas; CSP sem nada inline). `/nova/` e `/parallax/` só redirecionam para `/`. Parallax em `parallax.css` (animações guiadas pela rolagem, só CSS; sem suporte ou com "reduzir movimento", a página fica parada).
 - `/privacidade.html`: política de privacidade.
 - `/assets/guard.js`: carregado no início da página inicial, do convite e do download; esconde a página se ela for aberta dentro de outro site (o app web já faz o mesmo em `webguard.js`).
 - `robots.txt` e `sitemap.xml`: o convite (`/c/`) fica fora dos buscadores.

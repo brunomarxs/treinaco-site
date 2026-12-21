@@ -37,10 +37,7 @@
     /* ---- faixa com foto: o texto se descola da foto */
     .faixa-texto { animation: px-texto linear both; animation-timeline: view(); animation-range: cover; }
 
-    /* ---- funções: cada tela na sua velocidade */
-    .func-visual > .tel { animation: px-tela linear both; animation-timeline: view(); animation-range: cover; }
-    .duo > .tel:first-child { animation-name: px-tela-lenta; }
-    .duo > .desce { animation-name: px-tela-rapida; }
+    /* funções: telas sem parallax (as duas telas de cada par andam juntas com a página) */
 
     /* ---- personal: as telas dos cartões sobem de dentro do cartão */
     .cartao img { animation: px-cartao linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; }
@@ -63,8 +60,5 @@
 @keyframes px-perto-d { to { translate: 30px -230px; } }
 
 @keyframes px-texto       { from { translate: 0 70px; } to { translate: 0 -50px; } }
-@keyframes px-tela        { from { translate: 0 50px; } to { translate: 0 -50px; } }
-@keyframes px-tela-lenta  { from { translate: 0 30px; } to { translate: 0 -30px; } }
-@keyframes px-tela-rapida { from { translate: 0 110px; } to { translate: 0 -110px; } }
 @keyframes px-cartao      { from { translate: 0 60px; } to { translate: 0 0; } }
 @keyframes px-marca       { from { translate: 0 50px; } to { translate: 0 -50px; } }
