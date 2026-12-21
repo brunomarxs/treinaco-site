@@ -17,3 +17,9 @@ Depois de mudar `assets/landing/landing.css`, `parallax.css` ou `landing.js`,
 rode `python3 ferramentas/versao.py`. Ele coloca `?v=<hash>` nos links do
 `index.html`, para quem já visitou o site receber os arquivos novos em vez dos
 que estão no cache do navegador.
+
+## Google Search Console
+
+O `index.html` tem a tag `<meta name="google-site-verification" ...>` no `<head>`.
+Ela prova ao Google que o site é nosso e **não pode ser apagada**: o Search Console
+confere de tempos em tempos se ela continua lá e, se sumir, perde o acesso ao site.
