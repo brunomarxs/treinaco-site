@@ -23,3 +23,9 @@ que estão no cache do navegador.
 O `index.html` tem a tag `<meta name="google-site-verification" ...>` no `<head>`.
 Ela prova ao Google que o site é nosso e **não pode ser apagada**: o Search Console
 confere de tempos em tempos se ela continua lá e, se sumir, perde o acesso ao site.
+
+## Páginas de conteúdo (Google)
+
+- `ficha-de-treino-no-celular/`: como passar a ficha em PDF ou Word para o app. Usa `landing.css`, `paginas.css` e `landing.js`.
+- Só descreve o que a importação faz de verdade (`web/src/lib/importer.js` no app). Mudou a importação, reveja a página.
+- Página nova: título e descrição próprios, `canonical`, link a partir da página inicial, linha no `sitemap.xml` e entrada em `ferramentas/versao.py`.
